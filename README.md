@@ -1,5 +1,5 @@
 <h1 align="center">Hey!, I am Sem ,a web developer based in Türkiye</h1> 
-<h2 align="center"> <i>Clouds </i> (Oracle SQL/ MangoBD), HTML/CSS </h2>
+<h2 align="center"></h2>
 <h3 align="center">A passionate Full Stack developer from Tchad</h3>
 
 - 🔭 I’m currently working on InternShip project [Front-end project](https://yesilyurtarge.com/)
