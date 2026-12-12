@@ -1,4 +1,4 @@
-<h1 align="center">Hey!, I am Sem ,a web developer based in Türkiye</h1> 
+<h1 align="center">Hey!, I am Sem and welcome to my profile ,a web developer based in Türkiye</h1> 
 <h2 align="center"></h2>
 <h3 align="center">A passionate Full Stack developer from Tchad</h3>
 
